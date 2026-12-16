@@ -3,13 +3,13 @@
   <img src="https://demolab.com" alt="Typing SVG" />
   <br><br>
   <a href="https://linkedin.com">
-    <img src="https://shields.io" />
+    <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com">
-    <img src="https://shields.io" />
+    <img src="https://shields.io" alt="LeetCode" />
   </a>
   <a href="https://github.com">
-    <img src="https://shields.io" />
+    <img src="https://shields.io" alt="Resume PDF" />
   </a>
 </div>
 
@@ -25,13 +25,13 @@
 
 ### 🛠️ Tech Stack & Languages
 <p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="SQL" />
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
 </p>
 
 ---
@@ -56,6 +56,7 @@
 
 ### 📊 GitHub Analytics
 <div align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
+  <img height="165em" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165em" src="https://vercel.app" alt="Top Languages" />
 </div>
+
