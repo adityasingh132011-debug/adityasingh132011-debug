@@ -46,10 +46,9 @@
 
 ---
 
-## 🏆 Certifications & Achievements
+## 🏆 Certifications & Achievements 🏆
 
-* 🏆 **Certificate of Excellence (Best Junior Coder & Founder of 2026)** — Recognized for outstanding innovation, coding mastery, and entrepreneurial leadership in technology (2026).
-* 📊 **Certificate of Appreciation (Outstanding Junior Data Analyst)** — Recognized for exceptional analytical insight, data mastery, and impactful problem-solving.
+* 📊 **Certificate of Appreciation (Outstanding Junior Data Analyst)** — Recognized for exceptional analytical insight, data mastery, and impactful problem-solving.🏆
 * 🏅 **Certificate of Excellence in Coding** — Recognized for practical coding work (August 2026).
 * 🎖️ **Certificate of Appreciation (Programming & Coding)** — Recognized for programming dedication.
 * 🇮🇳 **Pariksha Pe Charcha 2026 (9th Edition)** — Ministry of Education, Govt. of India & NCERT.
